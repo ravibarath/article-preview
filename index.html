@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Article preview component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./script.js"></script>
+  </head>
+  <body>
+    <main>
+      <div class="card">
+        <img
+          class="card-img"
+          src="images/drawers.jpg"
+          alt="a bright green chest of drawers with a couple art prints and vase of dried flowers against a white brick wall"
+        />
+        <div class="card-content">
+          <h2>
+            Shift the overall look and feel by adding these wonderful touches to
+            furniture in your home
+          </h2>
+          <p>
+            Ever been in a room and felt like something was missing? Perhaps it
+            felt slightly bare and uninviting. I’ve got some simple tips to help
+            you make any room feel complete.
+          </p>
+          <div class="card-footer">
+            <img
+              src="./images/avatar-michelle.jpg"
+              alt="Michelle's avatar"
+              class="avatar"
+            />
+            <div>
+              <strong>Michelle Appleton</strong>
+              <span class="date">28 Jun 2020</span>
+            </div>
+            <button class="btn-share" id="btn-share" aria-controls="share-bar">
+              <span class="sr-only">Click to open/close share options menu</span
+              ><img src="./images/icon-share.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div class="share-bar hidden" id="share-bar" aria-hidden="true" inert>
+          <div class="share-menu">
+            <span class="share">Share</span>
+            <a href="#" title="share to facebook"
+              ><img src="./images/icon-facebook.svg" alt=""
+            /></a>
+            <a href="#" title="share on twitter"
+              ><img src="./images/icon-twitter.svg" alt=""
+            /></a>
+            <a href="#" title="save to pinterest"
+              ><img src="./images/icon-pinterest.svg" alt=""
+            /></a>
+            <button class="btn-share">
+              <span class="sr-only">Click to open/close share options menu</span
+              ><img src="./images/icon-share.svg" alt="" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- Live region to announce menu state changes -->
+    <div
+      aria-live="polite"
+      aria-atomic="true"
+      class="sr-only"
+      id="share-status"
+    ></div>
+  </body>
+</html>
